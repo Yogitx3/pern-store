@@ -10,3 +10,42 @@ dist
 client/public/sitemap.xml
 .terraform/
 .terraform.lock.hcl
+
+# Node.js dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Environment files
+.env
+.env.* 
+*.env
+
+# Build outputs
+dist/
+build/
+.cache/
+.next/
+out/
+
+# Logs
+logs
+*.log
+*.log.*
+coverage/
+
+# OS / Editor junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# PostgreSQL dump files
+*.sql
+*.dump
+
+# Docker stuff
+docker-compose.override.yml
+
